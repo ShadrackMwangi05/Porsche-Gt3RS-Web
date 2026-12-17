@@ -1,0 +1,10 @@
+{
+  "description": "Explore the Porsche 911 GT3 RS through an immersive automotive experience featuring cinematic storytelling, interactive engineering details, heritage, galleries, and specifications.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
