@@ -65,7 +65,7 @@ function Hero() {
         <Media asset={images.hero} eager className="h-full w-full object-cover object-center max-sm:w-[119%] max-sm:max-w-none max-sm:-translate-x-[8%] max-sm:object-contain motion-safe:animate-[ignite_1.5s_ease-out_both]"/>
       </div>
       <div className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(180deg,#080808_8%,transparent_46%,transparent_74%,#080808_100%)]"/>
-      <div className="relative mx-auto mt-[110px] flex flex-col items-center px-5 text-center motion-safe:animate-[appear_.85s_ease-out_both] sm:mt-[111px] lg:mt-[clamp(112px,13vh,155px)]">
+      <div className="relative mx-auto mt-[110px] flex flex-col items-center px-5 text-center motion-safe:animate-[fade-in_1.2s_ease-out_both] sm:mt-[111px] lg:mt-[clamp(112px,13vh,155px)]">
         <p className={`${kicker} mb-3 flex items-center gap-3`}><span className="h-1.5 w-1.5 bg-[#f22b24]"/> THE 992 GENERATION</p>
         <h1 className="font-display text-[clamp(4.1rem,13.1vw,13rem)] leading-[.78] font-extrabold tracking-[-.042em] whitespace-nowrap text-white">911 GT3 <span className="text-[#ef271f]">RS</span></h1>
         <p className="mt-5 max-w-[22rem] text-sm font-semibold tracking-[.15em] text-[#e7e7e7] sm:mt-6 sm:max-w-none sm:tracking-[.25em]">BORN ON THE TRACK. BUILT FOR THE ROAD.</p>
